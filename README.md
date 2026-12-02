@@ -1,4 +1,4 @@
-# CampusCompass 2.1 校園羅盤
+# CampusCompass 校園羅盤
 AI 智慧校園資訊與行動管理系統。將分散的公告轉成分類、日期候選、原文重點、待辦及行事曆事件；不需要 API Key 或資料庫。
 
 ## 安裝與啟動（Windows / macOS / Linux）
